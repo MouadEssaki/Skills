@@ -1,0 +1,16 @@
+{
+  "name": "mouad-essaki",
+  "owner": {
+    "name": "mouad-essaki"
+  },
+  "description": "Workflow skills and agents.",
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Daily workflow skills and agents: plan, implement, test, report, and review.",
+      "keywords": ["skills", "agents", "workflow"]
+    }
+  ]
+}

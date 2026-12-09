@@ -1,0 +1,9 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Daily workflow skills and agents: plan, implement, test, report, and review.",
+  "author": {
+    "name": "mouad-essaki"
+  },
+  "keywords": ["skills", "agents", "workflow"]
+}
