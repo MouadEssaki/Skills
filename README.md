@@ -7,23 +7,23 @@ Pick one install. Installing the plugin and also copying the skills gives you ev
 ## Claude Code
 
 ```bash
-claude plugin marketplace add mouad-essaki/skills
+claude plugin marketplace add MouadEssaki/Skills
 claude plugin install skills@mouad-essaki
 ```
 
-This installs skills, agents, and any tools added later. Replace `mouad-essaki/skills` with the repo path if yours differs.
+This installs skills, agents, and any tools added later. Replace `MouadEssaki/Skills` with the repo path if yours differs.
 
 ## Codex
 
 ```bash
-codex plugin marketplace add mouad-essaki/skills
+codex plugin marketplace add MouadEssaki/Skills
 codex plugin add skills@mouad-essaki
 ```
 
 ## GitHub Copilot
 
 ```bash
-copilot plugin marketplace add mouad-essaki/skills
+copilot plugin marketplace add MouadEssaki/Skills
 copilot plugin install skills@mouad-essaki
 ```
 
@@ -32,7 +32,7 @@ Then, once, add to `~/.copilot/settings.json`:
 ```json
 {
   "extraKnownMarketplaces": {
-    "mouad-essaki": { "source": { "source": "github", "repo": "mouad-essaki/skills" }, "autoUpdate": true }
+    "mouad-essaki": { "source": { "source": "github", "repo": "MouadEssaki/Skills" }, "autoUpdate": true }
   }
 }
 ```
@@ -42,8 +42,8 @@ In VS Code, run **Chat: Install Plugin From Source** and enter the repo URL.
 ## Cursor, Antigravity, and any other harness
 
 ```bash
-npx skills add mouad-essaki/skills -a cursor
-npx skills add mouad-essaki/skills -a antigravity
+npx skills add MouadEssaki/Skills -a cursor
+npx skills add MouadEssaki/Skills -a antigravity
 ```
 
 Omit `-a` to choose the harness. This copies skills only. Agents install with the plugin routes above.
